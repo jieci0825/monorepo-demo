@@ -1,1 +1,1 @@
-console.log('hello apps/mobile1')
+console.log('hello apps/mobile')
