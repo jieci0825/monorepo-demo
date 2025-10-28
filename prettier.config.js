@@ -15,5 +15,5 @@ export default {
     // 使用单引号
     singleQuote: true,
     // 对象属性最后一个逗号
-    trailingComma: 'all'
+    trailingComma: 'all',
 }

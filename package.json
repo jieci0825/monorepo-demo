@@ -7,7 +7,8 @@
     "scripts": {
         "lint:prettier": "prettier --write \"**/*.{js,ts,mjs,cjs,json,tsx,css,scss,less,vue,html,md}\"",
         "lint:eslint": "eslint",
-        "commit": "git-cz"
+        "commit": "git-cz",
+        "prepare": "husky"
     },
     "config": {
         "commitizen": {
@@ -26,10 +27,19 @@
     "devDependencies": {
         "@commitlint/cli": "^20.1.0",
         "@commitlint/config-conventional": "^20.0.0",
+        "@eslint/js": "^9.38.0",
         "@types/node": "^24.9.1",
         "commitizen": "^4.3.1",
         "cz-git": "^1.12.0",
+        "eslint": "^9.38.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.4",
+        "eslint-plugin-vue": "^10.5.1",
+        "globals": "^16.4.0",
+        "husky": "^9.1.7",
+        "lint-staged": "^16.2.6",
         "prettier": "^3.6.2",
-        "typescript": "^5.9.3"
+        "typescript": "^5.9.3",
+        "typescript-eslint": "^8.46.2"
     }
 }
